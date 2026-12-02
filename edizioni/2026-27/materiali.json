@@ -1,0 +1,42 @@
+{
+  "lezioni": [
+    {
+      "titolo": "Lezione 1 - Variabili, tipi di dato e stampa",
+      "descrizione": "Prime prove con print(), numeri, stringhe e booleani. Stampa formattata dei dati di un prodotto e calcolo di uno sconto.",
+      "data": "2026-11-10",
+      "file": "lezione-1.ipynb"
+    },
+    {
+      "titolo": "Lezione 2 - Operatori, input e conversioni",
+      "descrizione": "Calcoli, confronti e operatori logici. Esercizi sui biglietti di un museo e su un conto da dividere.",
+      "data": "2026-11-12",
+      "file": "lezione-2.ipynb"
+    },
+    {
+      "titolo": "Lezione 3 - Condizioni con if, elif ed else",
+      "descrizione": "Condizioni semplici, composte e annidate per i biglietti del cinema. Esecuzione passo passo con Python Tutor.",
+      "data": "2026-11-19",
+      "file": "lezione-3.ipynb"
+    },
+    {
+      "titolo": "Lezione 4 - Cicli for e while",
+      "descrizione": "Uso di range(), break e continue negli esempi della cassa del supermercato e dello sportello bancomat.",
+      "data": "2026-11-24",
+      "file": "lezione-4.ipynb"
+    }
+  ],
+  "esercitazioni": [
+    {
+      "titolo": "Esercitazione 1 - Il sistema di prenotazione del cinema",
+      "descrizione": "Prezzo dei biglietti, tariffa ridotta e status VIP. L'esercizio usa espressioni booleane per verificare chi ha diritto agli sconti.",
+      "data": "2026-11-17",
+      "file": "esercitazione-1.ipynb"
+    },
+    {
+      "titolo": "Esercitazione 2 - Prelievo ATM e Missione Alfa",
+      "descrizione": "Dallo sportello bancomat al rover su Marte, con cicli, controllo degli input e calcolo dell'autonomia per rientrare alla base.",
+      "data": "2026-11-26",
+      "file": "esercitazione-2.ipynb"
+    }
+  ]
+}

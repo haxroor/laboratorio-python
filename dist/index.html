@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <base target="_blank">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Laboratorio di programmazione Python per la laurea magistrale in Digital Humanities a Tor Vergata, a.a. {{anno_accademico}}.">
+  <title>Laboratorio di programmazione Python | Tor Vergata</title>
+  <script src="../assets/tema.js"></script>
+  <link rel="stylesheet" href="../assets/stile.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenuto" target="_self">Vai al contenuto</a>
+
+  <header class="barra" id="inizio">
+    <div class="contenitore">
+      <span class="nome-sito"><img src="../assets/python-logo.svg" width="26" height="32" alt="">Laboratorio Python</span>
+      <div class="azioni">
+        <nav aria-label="Navigazione del laboratorio">
+          <a href="#notebook">Lezioni</a>
+          <a href="#esercitazioni">Esercitazioni</a>
+          <a href="#link-utili">Link utili</a>
+        </nav>
+        <label class="scelta-tema" hidden>
+          Tema:
+          <select id="tema">
+            <option value="system">Sistema</option>
+            <option value="light">Chiaro</option>
+            <option value="dark">Scuro</option>
+          </select>
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenuto" tabindex="-1">
+    <section class="apertura" id="laboratorio" aria-labelledby="titolo">
+      <div class="contenitore apertura-interno">
+        <div>
+          <p class="metadati">Digital Humanities <span>a.a. {{anno_accademico}}</span></p>
+          <h1 id="titolo">Laboratorio di programmazione <span>Python</span></h1>
+          <p class="presentazione">Laboratorio Python per la laurea magistrale in Digital Humanities dell'Università degli Studi di Roma Tor Vergata.</p>
+          <p class="docenti">Leonardo Arcangeli, Gabriele Maraia</p>
+        </div>
+        <figure class="esempio">
+          <figcaption>laboratorio.py</figcaption>
+          <pre class="codice"><code>saluto = <span>"Hello, World!"</span>
+print(saluto)</code></pre>
+          <div class="risultato">
+            <p>Output</p>
+            <pre><samp>Hello, World!</samp></pre>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="contenitore sezione" id="notebook" aria-labelledby="titolo-lezioni">
+      <h2 id="titolo-lezioni">Lezioni</h2>
+      <!-- lezioni -->
+    </section>
+
+    <section class="contenitore sezione" id="esercitazioni" aria-labelledby="titolo-esercitazioni">
+      <h2 id="titolo-esercitazioni">Esercitazioni</h2>
+      <!-- esercitazioni -->
+    </section>
+
+    <section class="contenitore sezione" id="link-utili" aria-labelledby="titolo-link-utili">
+      <h2 id="titolo-link-utili">Link utili</h2>
+      <div class="risorse">
+        <h3>Strumenti</h3>
+        <!-- strumenti -->
+        <h3 id="libri">Libri di testo</h3>
+        <!-- libri -->
+        <h3 id="videocorsi">Videocorsi</h3>
+        <!-- videocorsi -->
+      </div>
+    </section>
+  </main>
+</body>
+</html>

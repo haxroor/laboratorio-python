@@ -1,0 +1,32 @@
+{
+  "strumenti": [
+    {
+      "titolo": "Python Tutor - Esecuzione passo passo",
+      "url": "https://pythontutor.com/python-compiler.html"
+    }
+  ],
+  "libri": [
+    {
+      "titolo": "Pensare da Informatico - Imparare con Python",
+      "url": "https://www.python.it/doc/Howtothink/HowToThink_ITA.pdf"
+    },
+    {
+      "titolo": "Python per tutti",
+      "url": "https://do1.dr-chuck.com/pythonlearn/IT_it/pythonlearn.pdf"
+    }
+  ],
+  "videocorsi": [
+    {
+      "titolo": "Corso Python completo - Edoardo Midali",
+      "url": "https://www.youtube.com/playlist?list=PLP5MAKLy8lP8FAytdm2ncZbPioA9A2SgF"
+    },
+    {
+      "titolo": "Esercizi Python con soluzione - Edoardo Midali",
+      "url": "https://www.youtube.com/playlist?list=PLP5MAKLy8lP8egsjV8PFOcHGq3oRHAn8a"
+    },
+    {
+      "titolo": "Corso Python - Edoardo Midali",
+      "url": "https://www.youtube.com/playlist?list=PLKI8NXTn_4AA"
+    }
+  ]
+}

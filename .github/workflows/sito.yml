@@ -1,0 +1,47 @@
+name: Sito del laboratorio
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sito-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - run: python3 build.py
+      - name: Salva l'anteprima
+        uses: actions/upload-artifact@v7
+        with:
+          name: sito
+          path: _site/
+          if-no-files-found: error
+      - name: Prepara GitHub Pages
+        if: ${{ vars.PUBBLICA_SITO == 'true' && github.ref == 'refs/heads/main' }}
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site/
+
+  deploy:
+    if: ${{ vars.PUBBLICA_SITO == 'true' && github.ref == 'refs/heads/main' }}
+    needs: build
+    permissions:
+      pages: write
+      id-token: write
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pagine.outputs.page_url }}
+    steps:
+      - id: pagine
+        uses: actions/deploy-pages@v4
