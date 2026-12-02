@@ -14,7 +14,7 @@
     },
     {
       "titolo": "Lezione 3 - Condizioni con if, elif ed else",
-      "descrizione": "Condizioni semplici, composte e annidate per i biglietti del cinema. Esecuzione passo passo con Python Tutor.",
+      "descrizione": "Condizioni semplici, composte e annidate per un sistema di prenotazione. Esecuzione passo passo con Python Tutor.",
       "data": "2026-11-19",
       "file": "lezione-3.ipynb"
     },
