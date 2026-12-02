@@ -27,7 +27,7 @@
   ],
   "esercitazioni": [
     {
-      "titolo": "Esercitazione 1 - Il sistema di prenotazione del cinema",
+      "titolo": "Esercitazione 1 - Sistema di prenotazione del cinema",
       "descrizione": "Prezzo dei biglietti, tariffa ridotta e status VIP. L'esercizio usa espressioni booleane per verificare chi ha diritto agli sconti.",
       "data": "2026-11-17",
       "file": "esercitazione-1.ipynb"
